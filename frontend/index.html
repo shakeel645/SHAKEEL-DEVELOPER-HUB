@@ -1,0 +1,863 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Shaik Shakeel - Python Full Stack Developer. Explore projects, skills and programming tutorials.">
+    <meta name="theme-color" content="#080914">
+
+    <title>Shaik Shakeel | Python Full Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Devicon Technology Logos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND EFFECTS -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <canvas id="particles"></canvas>
+
+    <!-- NAVIGATION -->
+    <header class="navbar" id="navbar">
+
+        <a href="#home" class="logo">
+            <i class="fa-solid fa-code"></i>
+            SHAKEEL<span>.DEV</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link active">
+                <i class="fa-solid fa-house"></i> Home
+            </a>
+
+            <a href="#about" class="nav-link">
+                <i class="fa-solid fa-user"></i> About
+            </a>
+
+            <a href="#skills" class="nav-link">
+                <i class="fa-solid fa-laptop-code"></i> Skills
+            </a>
+
+            <a href="#projects" class="nav-link">
+                <i class="fa-solid fa-folder-open"></i> Projects
+            </a>
+
+            <a href="#youtube" class="nav-link">
+                <i class="fa-brands fa-youtube"></i> YouTube
+            </a>
+
+            <a href="#contact" class="nav-link">
+                <i class="fa-solid fa-envelope"></i> Contact
+            </a>
+        </nav>
+
+        <a href="#contact" class="nav-button">
+            Let's Talk
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero section" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Available for Opportunities
+                </div>
+
+                <p class="hero-intro">
+                    HELLO, I'M SHAKEEL
+                </p>
+
+                <h1>
+                    Building Digital
+                    <span class="gradient-text">Experiences.</span>
+                </h1>
+
+                <h2 class="hero-role">
+                    I'm a <span id="typingText"></span>
+                    <span class="cursor">|</span>
+                </h2>
+
+                <p class="hero-description">
+                    I build modern, scalable and user-friendly web applications
+                    using Python, JavaScript, React and powerful backend technologies.
+                    Passionate about coding, learning and creating solutions that matter.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="primary-button">
+                        <i class="fa-solid fa-rocket"></i>
+                        Explore My Work
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="secondary-button">
+                        <i class="fa-regular fa-envelope"></i>
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <!-- SOCIAL ICONS -->
+                <div class="social-links">
+
+                    <a href="https://github.com/shakeel645"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a href="mailto:your-email@example.com"
+                       aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- 3D PROFILE AREA -->
+            <div class="hero-visual reveal">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <!-- FLOATING TECHNOLOGY ICONS -->
+                <div class="floating-tech tech-python">
+                    <i class="devicon-python-plain colored"></i>
+                    Python
+                </div>
+
+                <div class="floating-tech tech-react">
+                    <i class="devicon-react-original colored"></i>
+                    React
+                </div>
+
+                <div class="floating-tech tech-database">
+                    <i class="fa-solid fa-database"></i>
+                    Database
+                </div>
+
+                <div class="profile-card" id="profileCard">
+
+                    <div class="profile-card-top">
+                        <span class="profile-dot"></span>
+                        <span class="profile-dot"></span>
+                        <span class="profile-dot"></span>
+
+                        <span class="card-label">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            DEVELOPER PROFILE
+                        </span>
+                    </div>
+
+                    <!-- SHAKEEL PROFILE PHOTO -->
+                    <div class="profile-image">
+                        <img
+                            src="shakeel.jpg"
+                            alt="Shaik Shakeel - Python Full Stack Developer"
+                            class="my-profile-photo"
+                        >
+                    </div>
+
+                    <h3>Shaik Shakeel</h3>
+
+                    <p>
+                        <i class="fa-solid fa-code"></i>
+                        Python Full Stack Developer
+                    </p>
+
+                    <div class="profile-tags">
+                        <span><i class="devicon-python-plain"></i> Python</span>
+                        <span><i class="devicon-react-original"></i> React</span>
+                        <span><i class="fa-solid fa-database"></i> SQL</span>
+                    </div>
+
+                    <div class="profile-card-bottom">
+                        <span>
+                            <i class="fa-solid fa-laptop-code"></i>
+                            Building the Future
+                        </span>
+
+                        <span class="online-label">
+                            <i class="fa-solid fa-circle"></i> Online
+                        </span>
+                    </div>
+
+                </div>
+
+                <div class="floating-code code-one">
+                    <span>01</span>
+                    <i class="fa-brands fa-python"></i>
+                    const developer = "Shakeel";
+                </div>
+
+                <div class="floating-code code-two">
+                    <span>02</span>
+                    <i class="fa-solid fa-terminal"></i>
+                    Python + React + SQL
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <i class="fa-solid fa-angles-down"></i>
+            </a>
+
+        </section>
+
+        <!-- TECHNOLOGY STACK -->
+        <section class="tech-strip">
+
+            <div class="tech-track">
+
+                <span><i class="devicon-python-plain colored"></i> PYTHON</span>
+                <span>✦</span>
+
+                <span><i class="devicon-django-plain"></i> DJANGO</span>
+                <span>✦</span>
+
+                <span><i class="devicon-javascript-plain colored"></i> JAVASCRIPT</span>
+                <span>✦</span>
+
+                <span><i class="devicon-react-original colored"></i> REACT</span>
+                <span>✦</span>
+
+                <span><i class="devicon-mysql-original colored"></i> MYSQL</span>
+                <span>✦</span>
+
+                <span><i class="devicon-mongodb-plain colored"></i> MONGODB</span>
+                <span>✦</span>
+
+                <span><i class="devicon-fastapi-plain colored"></i> FASTAPI</span>
+                <span>✦</span>
+
+                <span><i class="devicon-github-original"></i> GITHUB</span>
+                <span>✦</span>
+
+                <span><i class="devicon-html5-plain colored"></i> HTML5</span>
+                <span>✦</span>
+
+                <span><i class="devicon-css3-plain colored"></i> CSS3</span>
+                <span>✦</span>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">
+                    <i class="fa-solid fa-user-astronaut"></i>
+                    01 / ABOUT ME
+                </span>
+
+                <h2>
+                    Turning Ideas Into
+                    <span class="gradient-text">Reality.</span>
+                </h2>
+
+                <p>
+                    A little about my journey, passion and development mindset.
+                </p>
+
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-main glass-card reveal">
+
+                    <div class="about-icon">
+                        <i class="fa-solid fa-terminal"></i>
+                    </div>
+
+                    <h3>
+                        <i class="fa-solid fa-code"></i>
+                        Developer. Learner. Creator.
+                    </h3>
+
+                    <p>
+                        I'm Shaik Shakeel, a Computer Science graduate specializing
+                        in IoT, passionate about Python Full Stack Development.
+                        I enjoy building practical web applications, exploring
+                        new technologies and sharing programming knowledge.
+                    </p>
+
+                    <p>
+                        My goal is to create meaningful digital products that
+                        solve real-world problems while continuously improving
+                        my engineering and problem-solving skills.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        Let's connect
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+                <div class="about-stats reveal">
+
+                    <div class="stat-card glass-card">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <h3>Full Stack</h3>
+                        <p>Development Focus</p>
+                    </div>
+
+                    <div class="stat-card glass-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <h3>B.Tech</h3>
+                        <p>CSE - IoT Graduate</p>
+                    </div>
+
+                    <div class="stat-card glass-card">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <h3>Creative</h3>
+                        <p>Problem Solving</p>
+                    </div>
+
+                    <div class="stat-card glass-card">
+                        <i class="fa-solid fa-rocket"></i>
+                        <h3>Growing</h3>
+                        <p>Always Learning</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="section skills-section" id="skills">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">
+                    <i class="fa-solid fa-microchip"></i>
+                    02 / MY EXPERTISE
+                </span>
+
+                <h2>
+                    Technologies I
+                    <span class="gradient-text">Work With.</span>
+                </h2>
+
+                <p>My development toolkit across the full stack.</p>
+
+            </div>
+
+            <div class="skills-grid">
+
+                <!-- FRONTEND -->
+                <article class="skill-card glass-card reveal">
+
+                    <div class="skill-card-icon purple">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <h3>
+                        <i class="fa-solid fa-display"></i>
+                        Frontend Development
+                    </h3>
+
+                    <p>Creating responsive, interactive and modern interfaces.</p>
+
+                    <div class="skill-list">
+                        <span><i class="devicon-html5-plain colored"></i> HTML5</span>
+                        <span><i class="devicon-css3-plain colored"></i> CSS3</span>
+                        <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                        <span><i class="devicon-react-original colored"></i> React.js</span>
+                        <span><i class="devicon-bootstrap-plain colored"></i> Bootstrap</span>
+                        <span><i class="fa-solid fa-mobile-screen"></i> Responsive Design</span>
+                    </div>
+
+                </article>
+
+                <!-- BACKEND -->
+                <article class="skill-card glass-card reveal">
+
+                    <div class="skill-card-icon blue">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+
+                    <h3>
+                        <i class="fa-solid fa-gears"></i>
+                        Backend Development
+                    </h3>
+
+                    <p>Building APIs, business logic and server-side applications.</p>
+
+                    <div class="skill-list">
+                        <span><i class="devicon-python-plain colored"></i> Python</span>
+                        <span><i class="devicon-django-plain"></i> Django</span>
+                        <span><i class="fa-solid fa-code"></i> DRF</span>
+                        <span><i class="devicon-flask-original"></i> Flask</span>
+                        <span><i class="devicon-fastapi-plain colored"></i> FastAPI</span>
+                        <span><i class="fa-solid fa-plug"></i> REST APIs</span>
+                    </div>
+
+                </article>
+
+                <!-- DATABASE -->
+                <article class="skill-card glass-card reveal">
+
+                    <div class="skill-card-icon green">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+
+                    <h3>
+                        <i class="fa-solid fa-table"></i>
+                        Database Development
+                    </h3>
+
+                    <p>Managing structured and flexible application data.</p>
+
+                    <div class="skill-list">
+                        <span><i class="devicon-mysql-original colored"></i> MySQL</span>
+                        <span><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+                        <span><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+                        <span><i class="devicon-sqlite-plain colored"></i> SQLite</span>
+                        <span><i class="fa-solid fa-database"></i> SQL</span>
+                        <span><i class="fa-solid fa-pen-to-square"></i> CRUD</span>
+                    </div>
+
+                </article>
+
+                <!-- TOOLS -->
+                <article class="skill-card glass-card reveal">
+
+                    <div class="skill-card-icon orange">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+
+                    <h3>
+                        <i class="fa-solid fa-toolbox"></i>
+                        Tools & Technologies
+                    </h3>
+
+                    <p>Tools used for coding, testing and collaboration.</p>
+
+                    <div class="skill-list">
+                        <span><i class="devicon-git-plain colored"></i> Git</span>
+                        <span><i class="devicon-github-original"></i> GitHub</span>
+                        <span><i class="devicon-vscode-plain colored"></i> VS Code</span>
+                        <span><i class="devicon-postman-plain colored"></i> Postman</span>
+                        <span><i class="fa-solid fa-lock"></i> JWT</span>
+                        <span><i class="fa-solid fa-code-branch"></i> Version Control</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">
+                    <i class="fa-solid fa-diagram-project"></i>
+                    03 / SELECTED WORK
+                </span>
+
+                <h2>
+                    Projects That
+                    <span class="gradient-text">Matter.</span>
+                </h2>
+
+                <p>Exploring ideas through practical software development.</p>
+
+            </div>
+
+            <div class="project-grid">
+
+                <!-- PROJECT ONE -->
+                <article class="project-card glass-card reveal">
+
+                    <div class="project-visual project-one">
+                        <i class="fa-solid fa-shield-heart"></i>
+                        <span>01 / WEB APPLICATION</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="project-type">
+                            <i class="fa-solid fa-layer-group"></i>
+                            FULL STACK
+                        </span>
+
+                        <h3>Secure Digital Health Vault</h3>
+
+                        <p>
+                            A secure platform for managing digital health records
+                            and patient communication.
+                        </p>
+
+                        <div class="project-tech">
+                            <span><i class="devicon-react-original"></i> React</span>
+                            <span><i class="devicon-fastapi-plain"></i> FastAPI</span>
+                            <span><i class="devicon-mongodb-plain"></i> MongoDB</span>
+                        </div>
+
+                        <a href="#contact" class="text-link">
+                            Explore project
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT TWO -->
+                <article class="project-card glass-card reveal">
+
+                    <div class="project-visual project-two">
+                        <i class="fa-solid fa-leaf"></i>
+                        <span>02 / AI APPLICATION</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="project-type">
+                            <i class="fa-solid fa-brain"></i>
+                            MACHINE LEARNING
+                        </span>
+
+                        <h3>Plant Leaf Disease Detection</h3>
+
+                        <p>
+                            An image-based application exploring plant disease
+                            classification with deep learning.
+                        </p>
+
+                        <div class="project-tech">
+                            <span><i class="devicon-python-plain"></i> Python</span>
+                            <span><i class="fa-solid fa-brain"></i> TensorFlow</span>
+                            <span><i class="fa-solid fa-image"></i> OpenCV</span>
+                        </div>
+
+                        <a href="#contact" class="text-link">
+                            Explore project
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- PROJECT THREE -->
+                <article class="project-card glass-card reveal">
+
+                    <div class="project-visual project-three">
+                        <i class="fa-solid fa-list-check"></i>
+                        <span>03 / WEB APPLICATION</span>
+                    </div>
+
+                    <div class="project-info">
+
+                        <span class="project-type">
+                            <i class="fa-solid fa-code"></i>
+                            BACKEND DEVELOPMENT
+                        </span>
+
+                        <h3>TaskNova</h3>
+
+                        <p>
+                            A task management application designed to organize
+                            everyday activities.
+                        </p>
+
+                        <div class="project-tech">
+                            <span><i class="devicon-python-plain"></i> Python</span>
+                            <span><i class="devicon-flask-original"></i> Flask</span>
+                            <span><i class="devicon-sqlite-plain"></i> SQLite</span>
+                        </div>
+
+                        <a href="#contact" class="text-link">
+                            Explore project
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- YOUTUBE SECTION -->
+        <section class="section youtube-section" id="youtube">
+
+            <div class="youtube-content glass-card reveal">
+
+                <div class="youtube-icon">
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+
+                <span class="section-label">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    04 / LEARN WITH ME
+                </span>
+
+                <h2>
+                    Let's Learn & Grow
+                    <span class="gradient-text">Together.</span>
+                </h2>
+
+                <p>
+                    Welcome to Coding Tech With Shakeel.
+                    Learn Python, Full Stack Development, backend technologies
+                    and real-world programming concepts.
+                </p>
+
+                <div class="youtube-topics">
+                    <span><i class="devicon-python-plain"></i> Python Tutorials</span>
+                    <span><i class="fa-solid fa-globe"></i> Web Development</span>
+                    <span><i class="fa-solid fa-database"></i> SQL & MongoDB</span>
+                    <span><i class="fa-solid fa-laptop-code"></i> Project Building</span>
+                </div>
+
+                <a href="https://www.youtube.com/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="primary-button">
+
+                    <i class="fa-brands fa-youtube"></i>
+                    Visit My YouTube Channel
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    05 / GET IN TOUCH
+                </span>
+
+                <h2>
+                    Let's Build Something
+                    <span class="gradient-text">Amazing.</span>
+                </h2>
+
+                <p>
+                    Have an opportunity, idea or collaboration in mind?
+                    Let's connect.
+                </p>
+
+            </div>
+
+            <div class="contact-grid">
+
+                <!-- CONTACT INFORMATION -->
+                <div class="contact-info glass-card reveal">
+
+                    <h3>
+                        <i class="fa-solid fa-comments"></i>
+                        Let's talk about your next idea.
+                    </h3>
+
+                    <p>
+                        I'm open to opportunities, learning and developer collaborations.
+                    </p>
+
+                    <a href="mailto:your-email@example.com" class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>your-email@example.com</span>
+                    </a>
+
+                    <a href="https://github.com/shakeel645"
+                       target="_blank" rel="noopener noreferrer"
+                       class="contact-item">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub Profile</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="contact-item">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>LinkedIn Profile</span>
+                    </a>
+
+                    <a href="https://www.youtube.com/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="contact-item">
+                        <i class="fa-brands fa-youtube"></i>
+                        <span>Coding Tech With Shakeel</span>
+                    </a>
+
+                </div>
+
+                <!-- CONTACT FORM -->
+                <form class="contact-form glass-card reveal" id="contactForm">
+
+                    <div class="form-row">
+
+                        <label for="name">
+                            <i class="fa-solid fa-user"></i>
+                            Your Name
+                        </label>
+
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name" required>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <label for="email">
+                            <i class="fa-solid fa-envelope"></i>
+                            Email Address
+                        </label>
+
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email" required>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <label for="subject">
+                            <i class="fa-solid fa-heading"></i>
+                            Subject
+                        </label>
+
+                        <input type="text" id="subject" name="subject"
+                               placeholder="What would you like to discuss?" required>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <label for="message">
+                            <i class="fa-solid fa-message"></i>
+                            Your Message
+                        </label>
+
+                        <textarea id="message" name="message" rows="4"
+                                  placeholder="Write your message..." required></textarea>
+
+                    </div>
+
+                    <button type="submit" class="primary-button submit-button">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Send Message
+                    </button>
+
+                    <p class="form-status" id="formStatus" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            <i class="fa-solid fa-code"></i>
+            SHAKEEL<span>.DEV</span>
+        </a>
+
+        <p>
+            Designed & Built with
+            <i class="fa-solid fa-heart heart"></i>
+            by Shakeel
+        </p>
+
+        <div class="footer-social">
+
+            <a href="https://github.com/shakeel645"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="https://www.youtube.com/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+            © <span id="currentYear"></span>
+            Shakeel Developer Hub. All rights reserved.
+        </p>
+
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
